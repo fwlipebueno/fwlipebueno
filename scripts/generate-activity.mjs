@@ -1,4 +1,4 @@
-import { mkdir, readFile, writeFile } from 'node:fs/promises';
+import { readFile, writeFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 
 const user = 'fwlipebueno';
@@ -35,7 +35,15 @@ async function fetchSnapshot() {
   const now = new Date();
   const end = Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate()) - dayMs;
   const start = end - (days - 1) * dayMs;
-  const query = 'query($who:String!,$from:DateTime!,$to:DateTime!){user(login:$who){login contributionsCollection(from:$from,to:$to){contributionCalendar{weeks{contributionDays{date contributionCount}}}}}}';
+  const query = `query($who: String!, $from: DateTime!, $to: DateTime!) {
+    user(login: $who) {
+      login
+      contributionsCollection(from: $from, to: $to) {
+        restrictedContributionsCount
+        contributionCalendar { weeks { contributionDays { date contributionCount } } }
+      }
+    }
+  }`;
   const response = await fetch('https://api.github.com/graphql', {
     method: 'POST',
     redirect: 'error',
@@ -48,9 +56,13 @@ async function fetchSnapshot() {
   if (!response.ok) throw new Error('GitHub calendar request failed: ' + response.status);
   const payload = await response.json();
   const account = payload.data?.user;
-  const weeks = account?.contributionsCollection?.contributionCalendar?.weeks;
+  const collection = account?.contributionsCollection;
+  const weeks = collection?.contributionCalendar?.weeks;
   if (payload.errors?.length || account?.login !== user || !Array.isArray(weeks)) {
     throw new Error('GitHub did not return a calendar for this account');
+  }
+  if (collection.restrictedContributionsCount !== 0) {
+    throw new Error('Cannot publish a calendar with restricted contribution counts');
   }
   const countsByDate = new Map();
   for (const week of weeks) {
@@ -108,13 +120,10 @@ const args = process.argv.slice(2);
 if (args.length > 1 || (args.length && args[0] !== '--refresh')) throw new Error('Usage: node scripts/generate-activity.mjs [--refresh]');
 const refresh = args[0] === '--refresh';
 const data = refresh ? await fetchSnapshot() : validate(JSON.parse(await readFile(file('data/contributions.json'), 'utf8')));
-const output = refresh ? 'contribution-preview/' : '';
-await mkdir(file(output + 'assets/'), { recursive: true });
 if (refresh) {
-  await mkdir(file(output + 'data/'), { recursive: true });
-  await writeFile(file(output + 'data/contributions.json'), JSON.stringify(data, null, 2) + '\n');
+  await writeFile(file('data/contributions.json'), JSON.stringify(data, null, 2) + '\n');
 }
 for (const [mode, palette] of Object.entries(palettes)) {
-  await writeFile(file(output + 'assets/activity-' + mode + '.svg'), render(data, palette));
+  await writeFile(file('assets/activity-' + mode + '.svg'), render(data, palette));
 }
 console.log('Rendered ' + days + ' days of GitHub activity (' + data.from + ' to ' + data.to + ').');

@@ -42,11 +42,13 @@ Desenvolvo serviços backend e aplicações full stack e curso Engenharia de Sof
 <details>
 <summary>Superfície de contribuições públicas</summary>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-dark.svg">
-  <img src="./assets/activity-light.svg" width="750" alt="84 dias completos de atividade pública no GitHub. Pontos mais altos representam mais contribuições naquele dia.">
-</picture>
+<a href="https://github.com/fwlipebueno?tab=overview#js-contribution-activity-description">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-dark.svg">
+    <img src="./assets/activity-light.svg" width="750" alt="Abrir o calendário de contribuições do GitHub. O gráfico mostra os últimos 84 dias completos de atividade pública.">
+  </picture>
+</a>
 
-Recorte público. Um ponto por dia, com altura conforme a contagem. [Calendário no GitHub](https://github.com/fwlipebueno#js-contribution-activity).
+Atualizado diariamente. Pontos mais altos representam mais contribuições. Selecione o gráfico para ver o calendário nativo no meu perfil do GitHub.
 
 </details>

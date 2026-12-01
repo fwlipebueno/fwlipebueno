@@ -1,27 +1,39 @@
-name: Preview public activity surface refresh
+name: Update public activity surface
 
 on:
+  schedule:
+    - cron: '23 7 * * *'
   workflow_dispatch:
 
-permissions:
-  contents: read
+permissions: {}
+
+concurrency:
+  group: public-activity-surface
+  cancel-in-progress: false
 
 jobs:
-  preview:
+  update:
     if: github.repository == 'fwlipebueno/fwlipebueno' && github.ref_name == github.event.repository.default_branch
+    permissions:
+      contents: write
     runs-on: ubuntu-24.04
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
-          persist-credentials: false
+          ref: ${{ github.event.repository.default_branch }}
       - name: Fetch calendar and render both themes
         env:
           GITHUB_TOKEN: ${{ github.token }}
         run: node scripts/generate-activity.mjs --refresh
-      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
-        with:
-          name: activity-surface-preview
-          path: contribution-preview/
-          if-no-files-found: error
-          retention-days: 7
+      - name: Publish changed snapshot
+        env:
+          GIT_AUTHOR_NAME: github-actions[bot]
+          GIT_AUTHOR_EMAIL: 41898282+github-actions[bot]@users.noreply.github.com
+          GIT_COMMITTER_NAME: github-actions[bot]
+          GIT_COMMITTER_EMAIL: 41898282+github-actions[bot]@users.noreply.github.com
+        run: |
+          git add -- data/contributions.json assets/activity-dark.svg assets/activity-light.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m 'Update public contribution snapshot'
+          git push origin "HEAD:refs/heads/$GITHUB_REF_NAME"

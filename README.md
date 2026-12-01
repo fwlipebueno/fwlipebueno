@@ -42,11 +42,13 @@ I build backend services and full-stack applications, and study Software Enginee
 <details>
 <summary>Public contribution surface</summary>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-dark.svg">
-  <img src="./assets/activity-light.svg" width="750" alt="84 complete days of public GitHub activity. Taller points represent higher daily contribution counts.">
-</picture>
+<a href="https://github.com/fwlipebueno?tab=overview#js-contribution-activity-description">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-dark.svg">
+    <img src="./assets/activity-light.svg" width="750" alt="Open the GitHub contribution calendar. This chart shows the last 84 complete days of public activity.">
+  </picture>
+</a>
 
-Public snapshot. One point per day, raised by contribution count. [Calendar on GitHub](https://github.com/fwlipebueno#js-contribution-activity).
+Updated daily. Taller points represent more contributions. Select the chart to see the native calendar on my GitHub profile.
 
 </details>
