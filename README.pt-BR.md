@@ -44,11 +44,13 @@ Desenvolvo serviços backend e aplicações full stack e curso Engenharia de Sof
 
 <a href="https://github.com/fwlipebueno?tab=overview#js-contribution-activity-description">
   <picture>
+    <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="./assets/activity-dark-motion.svg">
+    <source media="(prefers-color-scheme: light) and (prefers-reduced-motion: no-preference)" srcset="./assets/activity-light-motion.svg">
     <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-dark.svg">
     <img src="./assets/activity-light.svg" width="750" alt="Abrir o calendário de contribuições do GitHub. O gráfico mostra os últimos 84 dias completos de atividade pública.">
   </picture>
 </a>
 
-Atualizado diariamente. Pontos mais altos representam mais contribuições. Selecione o gráfico para ver o calendário nativo no meu perfil do GitHub.
+Atualizado diariamente. Cada ponto é um dia. Pinos mais altos representam mais contribuições. [Veja a atividade por trás do gráfico](https://github.com/fwlipebueno?tab=overview#js-contribution-activity).
 
 </details>

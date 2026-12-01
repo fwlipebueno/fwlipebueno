@@ -44,11 +44,13 @@ I build backend services and full-stack applications, and study Software Enginee
 
 <a href="https://github.com/fwlipebueno?tab=overview#js-contribution-activity-description">
   <picture>
+    <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="./assets/activity-dark-motion.svg">
+    <source media="(prefers-color-scheme: light) and (prefers-reduced-motion: no-preference)" srcset="./assets/activity-light-motion.svg">
     <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-dark.svg">
     <img src="./assets/activity-light.svg" width="750" alt="Open the GitHub contribution calendar. This chart shows the last 84 complete days of public activity.">
   </picture>
 </a>
 
-Updated daily. Taller points represent more contributions. Select the chart to see the native calendar on my GitHub profile.
+Updated daily. Each dot is a day. Taller pins represent more contributions. [See the activity behind the chart](https://github.com/fwlipebueno?tab=overview#js-contribution-activity).
 
 </details>

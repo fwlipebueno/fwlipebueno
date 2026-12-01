@@ -33,7 +33,7 @@ jobs:
           GIT_COMMITTER_NAME: github-actions[bot]
           GIT_COMMITTER_EMAIL: 41898282+github-actions[bot]@users.noreply.github.com
         run: |
-          git add -- data/contributions.json assets/activity-dark.svg assets/activity-light.svg
+          git add -- data/contributions.json assets/activity-{dark,light}{,-motion}.svg
           if git diff --cached --quiet; then exit 0; fi
           git commit -m 'Update public contribution snapshot'
           git push origin "HEAD:refs/heads/$GITHUB_REF_NAME"
