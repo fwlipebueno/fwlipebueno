@@ -1,3 +1,6 @@
+<details open>
+<summary>Mostrar ou ocultar o banner</summary>
+
 <picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" type="image/webp" srcset="./assets/hero-mobile-dark-motion.webp">
   <source media="(max-width: 600px) and (prefers-color-scheme: light) and (prefers-reduced-motion: no-preference)" type="image/webp" srcset="./assets/hero-mobile-light-motion.webp">
@@ -8,6 +11,8 @@
   <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-desktop-dark.png">
   <img src="./assets/hero-desktop-light.png" width="1100" alt="Felipe Bueno, Desenvolvedor de Software | Backend e Full Stack">
 </picture>
+
+</details>
 
 [LinkedIn](https://www.linkedin.com/in/felipeabueno/) · [English](./README.md) · Cornélio Procópio, Brasil
 
