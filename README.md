@@ -20,6 +20,8 @@ I build backend services and full-stack applications, and study Software Enginee
 
 ## <img src="./assets/glyph-section.svg" width="24" alt=""> Selected work
 
+<img src="./assets/glyph-meninas.svg" width="19" alt=""> **[Meninas Digitais Simulator](https://github.com/fwlipebueno/meninas-digitais-simulator/blob/main/README.en.md)** — Full-stack team project for a UTFPR outreach program. I contributed to the interface, progress integration and tests. [Live simulator](https://meninas-digitais-simulator-web.onrender.com/).
+
 <img src="./assets/glyph-wager.svg" width="19" alt=""> **[Distributed Wagering Processor](https://github.com/fwlipebueno/distributed-wagering-processor/blob/main/README.en.md)** — HTTP and SQS call the same financial use case. Each execution uses its own PostgreSQL transaction for wallet and ledger updates. Persistent idempotency, inbox and outbox handle retries.
 
 <picture>
@@ -30,8 +32,6 @@ I build backend services and full-stack applications, and study Software Enginee
 </picture>
 
 [Architecture](https://github.com/fwlipebueno/distributed-wagering-processor/blob/main/ARCHITECTURE.md) · [Local validation: 43 unit and 29 integration tests](https://github.com/fwlipebueno/distributed-wagering-processor/blob/main/AUDIT.md)
-
-<img src="./assets/glyph-meninas.svg" width="19" alt=""> **[Meninas Digitais Simulator](https://github.com/fwlipebueno/meninas-digitais-simulator/blob/main/README.en.md)** — Full-stack team project for a UTFPR outreach program. I contributed to the interface, progress integration and tests. [Live simulator](https://meninas-digitais-simulator-web.onrender.com/).
 
 <img src="./assets/glyph-orbital.svg" width="19" alt=""> **[Orbital Directive](https://github.com/fwlipebueno/orbital-directive)** — The server owns the simulation state and updates resources through transactions. Idempotency keys handle repeated commands.
 
