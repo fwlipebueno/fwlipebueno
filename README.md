@@ -32,12 +32,21 @@ I build backend services and full-stack applications, and study Software Enginee
 
 ## <img src="./assets/glyph-section.svg" width="24" alt=""> Toolkit
 
+<details open>
+<summary>Show or hide toolkit</summary>
+
 <picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="./assets/toolkit-mobile-dark-motion.webp" type="image/webp">
+  <source media="(max-width: 600px) and (prefers-color-scheme: light) and (prefers-reduced-motion: no-preference)" srcset="./assets/toolkit-mobile-light-motion.webp" type="image/webp">
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/toolkit-mobile-dark.svg">
   <source media="(max-width: 600px)" srcset="./assets/toolkit-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="./assets/toolkit-desktop-dark-motion.webp" type="image/webp">
+  <source media="(prefers-color-scheme: light) and (prefers-reduced-motion: no-preference)" srcset="./assets/toolkit-desktop-light-motion.webp" type="image/webp">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/toolkit-desktop-dark.svg">
   <img src="./assets/toolkit-desktop-light.svg" width="820" alt="TypeScript, Node.js, NestJS, Express, PostgreSQL, MySQL, React, Docker, GitHub Actions">
 </picture>
+
+</details>
 
 <details>
 <summary>Public contribution surface</summary>
