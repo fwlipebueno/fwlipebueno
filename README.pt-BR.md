@@ -20,6 +20,8 @@ Desenvolvo serviços backend e aplicações full stack e curso Engenharia de Sof
 
 ## <img src="./assets/glyph-section.svg" width="24" alt=""> Projetos selecionados
 
+<img src="./assets/glyph-meninas.svg" width="19" alt=""> **[Meninas Digitais Simulator](https://github.com/fwlipebueno/meninas-digitais-simulator)** — Projeto full stack em equipe para uma iniciativa de extensão da UTFPR. Contribuí com a interface, a integração do progresso e os testes. [Abrir simulador](https://meninas-digitais-simulator-web.onrender.com/).
+
 <img src="./assets/glyph-wager.svg" width="19" alt=""> **[Distributed Wagering Processor](https://github.com/fwlipebueno/distributed-wagering-processor)** — HTTP e SQS chamam o mesmo caso de uso financeiro. Cada execução usa sua própria transação PostgreSQL para atualizar carteira e ledger. Idempotência persistida, inbox e outbox tratam reenvios.
 
 <picture>
@@ -30,8 +32,6 @@ Desenvolvo serviços backend e aplicações full stack e curso Engenharia de Sof
 </picture>
 
 [Arquitetura](https://github.com/fwlipebueno/distributed-wagering-processor/blob/main/ARCHITECTURE.md) · [Validação local: 43 testes unitários e 29 de integração](https://github.com/fwlipebueno/distributed-wagering-processor/blob/main/AUDIT.md)
-
-<img src="./assets/glyph-meninas.svg" width="19" alt=""> **[Meninas Digitais Simulator](https://github.com/fwlipebueno/meninas-digitais-simulator)** — Projeto full stack em equipe para uma iniciativa de extensão da UTFPR. Contribuí com a interface, a integração do progresso e os testes. [Abrir simulador](https://meninas-digitais-simulator-web.onrender.com/).
 
 <img src="./assets/glyph-orbital.svg" width="19" alt=""> **[Orbital Directive](https://github.com/fwlipebueno/orbital-directive)** — O servidor controla o estado da simulação e atualiza os recursos em transações. Chaves de idempotência tratam comandos repetidos.
 
